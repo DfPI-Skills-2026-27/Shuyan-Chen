@@ -1,5 +1,7 @@
 # Beyond the Cover
 
+Author: Shuyan Chen
+
 Beyond the Cover is a personalised K-pop album data and interactive digital-species project. Album imagery, metadata and audio features are translated into a website workflow and a TouchDesigner real-time visual system.
 
 ## Repository contents
