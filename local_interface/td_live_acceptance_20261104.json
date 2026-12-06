@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-04",
+  "archive_url": "http://127.0.0.1:8771/",
+  "archive_root": "D:\\DBEYOND_THE_COVER_640\\BEYOND_THE_COVER_complete",
+  "target_project": "D:\\DBEYOND_THE_COVER_640\\BEYOND_THE_COVER_complete\\BEYOND_THE_COVER_interaction_v09.toe",
+  "original_project_sha256_before": "834BF189027188FBE979F04D56A8B6FC363F2B5FE5AC073D6916F62492E54020",
+  "original_project_sha256_after": "834BF189027188FBE979F04D56A8B6FC363F2B5FE5AC073D6916F62492E54020",
+  "observations": [
+    "Initial read-only MCP project_info identified the submission-copy project, so no explore command was sent to it.",
+    "Opened the original working v09 project via the TD file dialog. Its exact working-directory path was visible in the window title; no unsaved-change prompt appeared.",
+    "Observed archive_bridge DAT and active demo_frame Execute DAT with Frame Start enabled; timeline was running.",
+    "GET /api/touchdesigner/status returned unavailable after the project switch. UDP 127.0.0.1:18765 remained bound to TD process 12944. A stale socket was suspected, not confirmed.",
+    "Closed TD normally using its main-window close button to release the port. No save or discard action was performed.",
+    "Attempted to restart TD with the original project path. The new process reported MainWindowTitle TouchDesigner Key Retrieval Error and did not expose a project window.",
+    "No authentication or licensing dialog was automated. User action requested to launch TD normally and handle authorization."
+  ],
+  "live_cover_switching": "passed for both prepared covers by actual browser button clicks",
+  "status": "passed_web_linkage_manual_controls_parallax_demo_stop_and_user_confirmed_held_Canny",
+  "extended_runtime_acceptance": {
+    "date": "2026-11-04",
+    "project_identity": "Only original workspace v09 main project window present; original file SHA-256 unchanged",
+    "viewer_layout": "Initial viewer was only 547 pixels tall, hiding controls. Maximized viewer to expose full existing interface; no project layout code changed.",
+    "demo_start": "Clicked PLAY DEMO; ITZY assembled phase visible and bridge reported demo_running true",
+    "demo_stop": "During ITZY exploded phase clicked STOP; full artwork returned, DEPTH 40%, EXPLODE 0%, READY label and demo_running false",
+    "demo_full_run": "Restarted and allowed sequence to finish. Observed ITZY reassemble and SEVENTEEN reassemble stages, then DEMO COMPLETE / MANUAL READY, EXPLODE 0%, demo_running false",
+    "parallax": "On SEVENTEEN raised DEPTH to 96%, moved pointer between artwork upper-left and lower-right; distinct triangle/logo offsets visible. RESET restored 40%.",
+    "held_canny": "Passed by user visual confirmation on 2026-11-04: holding left mouse on artwork shows edges; releasing restores colour. Automated screenshot did not retain the held state; this is user-confirmed evidence, not an automated capture.",
+    "final_cover": "seventeen",
+    "final_depth_percent": 40,
+    "final_explode_percent": 0,
+    "final_demo_running": false,
+    "project_saved": false
+  },
+  "resumed_acceptance": {
+    "date": "2026-11-04",
+    "source_identity": "Confirmed original working-directory path in TD main-window title; only original TD project window remained before any explore click.",
+    "startup_resolution": "Normal app entry reopened the last submission path. Opened the exact original .toe from Explorer, then normally closed the extra submission session without saving. Original bridge responded after port ownership was released.",
+    "browser_url": "http://127.0.0.1:8771/",
+    "itzy": {
+      "dataset": "B_2018-2026",
+      "id": "1608248892",
+      "action": "Searched exact ID in browser, clicked Explore in TouchDesigner",
+      "visual": "Correct IT'z Different artwork opened in the interactive viewer",
+      "bridge_cover": "itzy",
+      "demo_running": false,
+      "initial_depth_percent": 40,
+      "initial_explode_percent": 0,
+      "manual_checks": [
+        "Dragged EXPLODE to 66%; visible separated foreground layers",
+        "Clicked REASSEMBLE; EXPLODE returned to 0% and artwork reassembled",
+        "Clicked DEPTH to 80%; displayed 80%",
+        "Clicked RESET; DEPTH returned to 40%"
+      ]
+    },
+    "seventeen": {
+      "dataset": "A_2010-2017",
+      "id": "999644771",
+      "action": "Replaced browser keyword with exact ID, clicked Explore in TouchDesigner",
+      "visual": "Correct 17 CARAT artwork replaced ITZY in the same viewer",
+      "bridge_cover": "seventeen",
+      "demo_running": false
+    },
+    "project_file_hash_unchanged": true,
+    "final_selected_cover": "seventeen",
+    "final_demo_running": false
+  },
+  "web_service": "healthy; 640 records; find-album-colour-v1",
+  "td_project_saved": false,
+  "bridge_code_changed": false,
+  "submission_files_modified": false,
+  "remaining": [
+    "Actual-phone colour interface testing remains separate from desktop responsive emulation."
+  ]
+}

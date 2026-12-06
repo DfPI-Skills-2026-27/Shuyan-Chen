@@ -1,0 +1,370 @@
+/* TouchDesigner organism theme
+   Visual-only layer: mirrors the cyan / magenta iridescent body, black habitat,
+   contour grooves and bioluminescent accents of the current TD species. */
+
+:root{
+  --bg:#03050a;
+  --panel:#080b12;
+  --panel2:#0d111b;
+  --pink:#ee4ea5;
+  --soft:#f0a7cf;
+  --text:#f2f7ff;
+  --muted:#9daabc;
+  --line:#243444;
+  --organism-cyan:#56d5ff;
+  --organism-blue:#588cf5;
+  --organism-violet:#a87cff;
+  --organism-magenta:#ec4da6;
+  --organism-pearl:#eaf6ff;
+  --organism-void:#020308;
+  --organism-panel:linear-gradient(145deg,rgba(10,15,25,.98),rgba(4,6,11,.99));
+  --organism-edge:rgba(105,203,255,.26);
+  --organism-glow:0 0 0 1px rgba(236,77,166,.12),0 16px 46px rgba(0,0,0,.42);
+}
+
+html{background:var(--organism-void)}
+
+body{
+  min-height:100vh;
+  font-size:16px;
+  background:
+    radial-gradient(ellipse at 70% 7%,rgba(76,181,255,.10),transparent 31%),
+    radial-gradient(ellipse at 31% 27%,rgba(201,70,174,.08),transparent 28%),
+    radial-gradient(circle at 12% 72%,rgba(77,121,239,.07),transparent 24%),
+    linear-gradient(180deg,#03050a 0%,#05050a 48%,#020307 100%);
+  color:var(--text);
+  font-family:"Segoe UI Variable","Segoe UI",Arial,sans-serif;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.42;
+  background-image:
+    radial-gradient(circle,rgba(225,244,255,.78) 0 1px,transparent 1.4px),
+    radial-gradient(circle,rgba(87,202,255,.46) 0 1px,transparent 1.5px);
+  background-position:0 0,43px 67px;
+  background-size:117px 117px,173px 173px;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.18;
+  background:repeating-radial-gradient(ellipse at 58% 44%,transparent 0 46px,rgba(90,203,255,.13) 47px 48px,transparent 49px 65px,rgba(231,75,164,.10) 66px 67px);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%,#000 84%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,#000 22%,#000 84%,transparent 100%);
+}
+
+::selection{background:rgba(86,213,255,.28);color:#fff}
+
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{
+  outline-color:var(--organism-cyan);
+  box-shadow:0 0 0 4px rgba(86,213,255,.12);
+}
+
+.eyebrow,.tiny,.local-tag,.system-strip,.lineage-canvas-label,
+.composition-stage-copy,.live-result-badge,.lifeform-status,
+.card-artist,.artist-name,.model-heading>span{
+  font-family:Consolas,"SFMono-Regular",monospace;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+.masthead{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  min-height:370px;
+  border-bottom:1px solid rgba(94,196,255,.28);
+  background:
+    radial-gradient(ellipse at 79% 43%,rgba(71,200,255,.20),transparent 17%),
+    radial-gradient(ellipse at 73% 44%,rgba(223,65,168,.18),transparent 27%),
+    linear-gradient(105deg,#03050a 14%,#090814 62%,#02040a 100%);
+  box-shadow:inset 0 -50px 90px rgba(0,0,0,.56);
+}
+
+.masthead::before{
+  content:"";
+  position:absolute;
+  width:min(52vw,760px);
+  aspect-ratio:1.25;
+  right:2vw;
+  top:50%;
+  transform:translateY(-50%) rotate(-8deg);
+  z-index:-1;
+  border-radius:48% 52% 56% 44% / 54% 43% 57% 46%;
+  opacity:.8;
+  background:
+    repeating-radial-gradient(ellipse at 52% 47%,transparent 0 19px,rgba(73,209,255,.32) 20px 21px,transparent 22px 31px,rgba(232,75,170,.25) 32px 33px),
+    radial-gradient(ellipse at 48% 51%,rgba(100,198,255,.30),rgba(177,80,205,.16) 37%,transparent 68%);
+  box-shadow:inset 0 0 70px rgba(94,214,255,.16),0 0 60px rgba(222,73,170,.12);
+}
+
+.masthead::after{
+  border:0;
+  opacity:.35;
+  background:linear-gradient(90deg,transparent,rgba(98,214,255,.8),rgba(235,79,171,.75),transparent);
+}
+
+.masthead h1{
+  max-width:850px;
+  color:#f6fbff;
+  font-family:"Segoe UI Variable Display","Segoe UI",sans-serif;
+  font-weight:300;
+  letter-spacing:-.055em;
+  text-shadow:0 0 30px rgba(78,199,255,.18);
+}
+
+.masthead h1 .title-dot{
+  color:var(--organism-cyan);
+  text-shadow:0 0 18px rgba(86,213,255,.75),0 0 42px rgba(236,77,166,.36);
+}
+
+.masthead p{color:#c7d3df}
+
+.masthead-stats span{
+  border-color:rgba(92,205,255,.23);
+  border-radius:6px;
+  background:linear-gradient(145deg,rgba(12,19,31,.96),rgba(6,7,14,.95));
+  box-shadow:inset 0 1px rgba(255,255,255,.04),0 12px 30px rgba(0,0,0,.25);
+}
+
+.masthead-stats b{font-family:"Segoe UI Variable Display","Segoe UI",sans-serif;color:#eaf8ff;text-shadow:0 0 17px rgba(93,210,255,.22)}
+.masthead-stats small{color:#91b6cb}
+
+.system-strip{
+  border-color:rgba(89,201,255,.18);
+  background:linear-gradient(90deg,rgba(5,9,16,.98),rgba(10,10,19,.98),rgba(5,8,14,.98));
+  box-shadow:0 12px 36px rgba(0,0,0,.38);
+}
+
+.system-strip>span,.local-tag{
+  border-color:rgba(89,205,255,.25)!important;
+  background:rgba(6,12,20,.88)!important;
+  color:#b8d7e7!important;
+}
+
+.system-strip>span::before,.local-tag span{
+  background:#58e4c2!important;
+  box-shadow:0 0 10px rgba(88,228,194,.78);
+}
+
+.filters,.detail-panel{
+  background:linear-gradient(180deg,rgba(6,9,16,.98),rgba(4,5,10,.98));
+  border-color:rgba(93,192,243,.16);
+}
+
+.filters{box-shadow:inset -1px 0 rgba(232,75,168,.07)}
+.detail-panel{box-shadow:inset 1px 0 rgba(86,213,255,.08)}
+
+.dna-basket,.composition-workspace,.audio-study,.saved-creations,
+.local-agent-panel,.audio-profile-stage,.lifeform-lab,
+.analysis-card,.identity-editor,.lineage-lab>aside{
+  position:relative;
+  isolation:isolate;
+  border-color:var(--organism-edge)!important;
+  border-radius:8px!important;
+  background:var(--organism-panel)!important;
+  box-shadow:var(--organism-glow),inset 0 1px rgba(226,247,255,.04)!important;
+}
+
+.composition-workspace::before,.dna-basket::before,.lifeform-lab::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  border-radius:inherit;
+  opacity:.22;
+  background:
+    radial-gradient(ellipse at 80% 5%,rgba(79,207,255,.33),transparent 26%),
+    radial-gradient(ellipse at 9% 96%,rgba(232,74,166,.22),transparent 31%);
+}
+
+.composition-workspace::after,.lifeform-lab::after{
+  content:"";
+  position:absolute;
+  right:2%;
+  top:2%;
+  width:38%;
+  aspect-ratio:1.6;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.18;
+  background:repeating-radial-gradient(ellipse at 50% 50%,transparent 0 14px,rgba(82,211,255,.42) 15px 16px,transparent 17px 25px);
+  -webkit-mask-image:radial-gradient(ellipse,#000,transparent 72%);
+  mask-image:radial-gradient(ellipse,#000,transparent 72%);
+}
+
+h2,h3,.results-bar h2,.section-top h2,#detail-title{
+  color:#f3f8ff;
+  font-family:"Segoe UI Variable Display","Segoe UI",sans-serif;
+  font-weight:560;
+  letter-spacing:-.025em;
+}
+
+.section-top h2,.results-bar h2,.composition-workspace>h2{
+  text-shadow:0 0 24px rgba(78,199,255,.10);
+}
+
+input,select{
+  min-height:44px;
+  border-color:rgba(98,185,230,.25);
+  border-radius:5px;
+  background:#050913;
+  color:#eaf5ff;
+}
+
+input:hover,select:hover{border-color:rgba(91,210,255,.48)}
+input::placeholder{color:#72879a}
+label{font-size:.875rem;color:#d4e5ef}
+.hint,.masthead p,.lineage-release-name{color:var(--muted)}
+
+.apply-button,.dna-select[aria-pressed=true],.motion-button.primary,
+#composition-result-download,#composition-apply,#composition-save{
+  border:1px solid rgba(157,230,255,.42)!important;
+  border-radius:5px!important;
+  background:linear-gradient(105deg,#42c9ef 0%,#7e8bf0 48%,#e84d9f 100%)!important;
+  color:#02050b!important;
+  box-shadow:0 10px 28px rgba(66,187,239,.13),inset 0 1px rgba(255,255,255,.44)!important;
+  text-shadow:none!important;
+}
+
+.apply-button:hover:enabled,.dna-select[aria-pressed=true]:hover,
+.motion-button.primary:hover,#composition-result-download:hover{
+  filter:brightness(1.12) saturate(1.05);
+  box-shadow:0 0 22px rgba(78,208,255,.24),0 12px 32px rgba(224,70,161,.16)!important;
+}
+
+.outline-button,.text-button,.motion-button:not(.primary),.dna-select{
+  border-color:rgba(91,199,252,.30)!important;
+  border-radius:5px!important;
+  background:linear-gradient(180deg,rgba(12,20,31,.94),rgba(5,8,14,.96))!important;
+  color:#c9e9f7!important;
+}
+
+.outline-button:hover:enabled,.text-button:hover,.motion-button:not(.primary):hover,.dna-select:hover:enabled{
+  border-color:rgba(238,77,166,.56)!important;
+  background:linear-gradient(180deg,rgba(21,33,48,.97),rgba(8,10,18,.97))!important;
+  color:#fff!important;
+}
+
+.composition-tabs{
+  gap:6px;
+  padding:6px;
+  border:1px solid rgba(84,193,246,.18);
+  border-radius:6px;
+  background:rgba(2,5,10,.68);
+}
+
+.composition-tabs button{
+  min-height:44px;
+  padding:10px 14px;
+  border:1px solid transparent;
+  border-radius:4px;
+  color:#8197a9;
+  font-family:Consolas,monospace;
+  font-size:.75rem;
+  letter-spacing:.04em;
+}
+
+.composition-tabs button[aria-current]{
+  border-color:rgba(92,211,255,.4);
+  background:linear-gradient(100deg,rgba(75,204,248,.15),rgba(222,73,166,.13));
+  color:#e9faff;
+  box-shadow:inset 0 -2px var(--organism-cyan),0 0 18px rgba(79,203,255,.09);
+}
+
+.cover-card,.audio-card,.lineage-list button,.lineage-mutation-grid article,
+.creation-roadmap li,.dna-selected li{
+  border-color:rgba(86,175,220,.18)!important;
+  border-radius:6px!important;
+  background:linear-gradient(155deg,#0b101a,#05070d)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.025);
+}
+
+.cover-card:hover,.lineage-list button:hover{
+  border-color:rgba(88,213,255,.58)!important;
+  box-shadow:0 0 0 1px rgba(235,77,168,.12),0 18px 42px rgba(0,0,0,.45)!important;
+}
+
+.cover-card.selected,.lineage-list button[aria-current=true]{
+  border-color:var(--organism-cyan)!important;
+  background:linear-gradient(150deg,rgba(20,41,56,.98),rgba(14,8,23,.98))!important;
+  box-shadow:0 0 0 1px rgba(232,78,167,.35),0 0 26px rgba(75,203,247,.13)!important;
+}
+
+.thumb-wrap,#detail-image{
+  background:radial-gradient(circle at 50% 42%,#152333,#05070c 72%);
+  border-color:rgba(89,196,245,.22);
+}
+
+.card-artist,.artist-name,.eyebrow,.tiny{color:#78dfff}
+
+.chip,.person-badge{
+  border-color:rgba(91,203,255,.28);
+  background:rgba(10,27,39,.78);
+  color:#aee9ff;
+}
+
+.lineage-specimen,.lifeform-stage,.live-result-scene{
+  border-color:rgba(91,211,255,.35)!important;
+  border-radius:6px!important;
+  background:
+    radial-gradient(ellipse at 50% 43%,rgba(70,176,232,.13),transparent 38%),
+    radial-gradient(ellipse at 42% 58%,rgba(222,66,167,.11),transparent 47%),
+    #02040a!important;
+  box-shadow:inset 0 0 70px rgba(57,157,224,.08),0 20px 50px rgba(0,0,0,.48)!important;
+}
+
+.lineage-canvas-wrap{
+  background:
+    radial-gradient(ellipse at 50% 46%,rgba(79,205,255,.15),rgba(14,8,25,.15) 34%,#020307 72%);
+}
+
+.lineage-canvas-label,.live-result-badge,.lifeform-status{
+  border-color:rgba(89,207,255,.38)!important;
+  background:rgba(2,6,12,.88)!important;
+  color:#bfefff!important;
+}
+
+.lineage-evidence{
+  border-left-color:var(--organism-cyan);
+  background:linear-gradient(90deg,rgba(74,203,249,.10),rgba(229,72,165,.04));
+}
+
+.lineage-reading h3,.lifeform-reading h3{
+  color:#dff8ff;
+  text-shadow:0 0 20px rgba(80,211,255,.18);
+}
+
+.audio-card audio{filter:hue-rotate(105deg) saturate(.85) brightness(.92)}
+
+.error{
+  border-color:rgba(255,104,146,.42);
+  background:linear-gradient(90deg,rgba(73,20,40,.78),rgba(17,9,17,.92));
+}
+
+footer{
+  border-color:rgba(89,198,246,.17);
+  background:#020409;
+  color:#74899b;
+}
+
+@media(max-width:580px){
+  body{font-size:16px}
+  .masthead{min-height:310px}
+  .masthead::before{width:92vw;right:-34vw;opacity:.48}
+  .composition-tabs{display:grid;grid-template-columns:1fr 1fr}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .apply-button,.outline-button,.cover-card,.composition-tabs button{transition:none!important}
+}

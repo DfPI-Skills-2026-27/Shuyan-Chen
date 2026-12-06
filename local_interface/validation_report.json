@@ -1,0 +1,91 @@
+{
+  "verified_at_utc": "2026-11-04T12:08:34.641876+00:00",
+  "url": "http://127.0.0.1:8765/",
+  "audit": {
+    "total_records": 640,
+    "unique_keys": 640,
+    "cohort_counts": {
+      "A_2010-2017": 320,
+      "B_2018-2026": 320
+    },
+    "analysis_rows": 640,
+    "analysis_source_missing": false,
+    "known_analysis": 640,
+    "unknown_analysis": 0,
+    "missing_yolo_keys": [],
+    "unmatched_yolo_keys": [],
+    "duplicate_yolo_keys": [],
+    "malformed_yolo_rows": 0,
+    "missing_images": [],
+    "person_detected": 363,
+    "no_person_detected": 277,
+    "no_object_detections": 185
+  },
+  "known_search_tests": [
+    {
+      "query": "ITZY",
+      "results": 24
+    },
+    {
+      "query": "itzy",
+      "results": 24
+    },
+    {
+      "query": "17 CARAT",
+      "results": 1
+    },
+    {
+      "query": "17 carat",
+      "results": 1
+    }
+  ],
+  "combined_filter_test": {
+    "cohort": "B_2018-2026",
+    "artist": "ITZY",
+    "year": "2022",
+    "person": "detected",
+    "count_min": 1,
+    "count_max": 23,
+    "results": 3
+  },
+  "clearing_filters_result_count": 640,
+  "integration_tests": {
+    "passed": 10,
+    "failed": 0,
+    "coverage": [
+      "640 unique records and join integrity",
+      "artist/title and case-insensitive search",
+      "combined metadata and model filters",
+      "clear and empty filters",
+      "details and saved zero detections",
+      "missing analysis is Unknown",
+      "duplicate/invalid analysis is Unknown",
+      "all 640 HTTP images and SHA-256 hashes",
+      "pagination and input/resource boundaries",
+      "static interface assets"
+    ]
+  },
+  "all_640_http_images_and_source_sha256_verified": true,
+  "windows_image_decode_check": {
+    "success": 640,
+    "failures": []
+  },
+  "javascript_syntax_check": "passed (node --check)",
+  "windows_launcher_check": "passed (START_BEYOND_THE_COVER.cmd --check)",
+  "source_checks": {
+    "A_2010-2017_metadata_unchanged": true,
+    "B_2018-2026_metadata_unchanged": true,
+    "YOLO_per_image_unchanged": true,
+    "TouchDesigner_v08_unchanged": true,
+    "original_downloads_script_unchanged": true
+  },
+  "browser_launch": "Chrome window title observed: BEYOND THE COVER ? Local Archive - Google Chrome",
+  "browser_visual_validation": "Not completed: computer-use app approval timed out. Preview layout and click interactions manually.",
+  "no_inference_run": true,
+  "no_packages_installed": true,
+  "limitations": [
+    "Metadata keyword search, not CLIP or semantic search.",
+    "57 B records lack colour tags/palettes.",
+    "YOLO outputs are predictions, not detection accuracy."
+  ]
+}

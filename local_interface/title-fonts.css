@@ -1,0 +1,122 @@
+@font-face {
+  font-family: "Rubik Glitch";
+  src: url("assets/fonts/rubik-glitch.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nabla";
+  src: url("assets/fonts/nabla.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ballet";
+  src: url("assets/fonts/ballet.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zodiak";
+  src: url("assets/fonts/zodiak-black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik Puddles";
+  src: url("assets/fonts/rubik-puddles.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cinzel Decorative";
+  src: url("assets/fonts/cinzel-decorative-bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+.material-text {
+  font-weight: var(--title-weight, 400) !important;
+}
+
+.material-text.material-candy {
+  letter-spacing: 0;
+  -webkit-text-stroke-width: 1px;
+}
+
+.title-font-options .material-text.material-candy {
+  font-size: 25px !important;
+}
+
+.material-text.material-chrome {
+  color: transparent !important;
+  background: linear-gradient(155deg,#fff 0%,#e8cce4 14%,#705271 29%,#fff7ff 45%,var(--title-colour,#e9a5c4) 61%,#4b2c50 78%,#fff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-stroke: 1px #f7e8f5;
+  filter: drop-shadow(0 2px 0 #321c37) drop-shadow(0 0 9px #d9a9cf88);
+  text-shadow: 1px 2px 0 #4a2c50,-1px -1px 0 #fff9;
+}
+
+.material-text.material-holo {
+  color: transparent !important;
+  background: linear-gradient(180deg,#fff 0%,#c8b3c9 18%,#4a2d4e 36%,#fff6ff 51%,var(--title-colour,#e9a5c4) 68%,#28152d 85%,#fff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-stroke: 1px #f7e9f5;
+  filter: drop-shadow(0 3px 0 #241129) drop-shadow(0 0 8px #e3b9df7a);
+  text-shadow: 1px 1px 0 #fff8,-2px 3px 0 #39203e;
+}
+
+.material-text.material-candy {
+  color: transparent !important;
+  background: linear-gradient(180deg,#fff 0%,#6e737c 20%,#f9fbff 36%,#30333a 54%,#d8dce4 72%,#545963 88%,#fff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-stroke: 1px #f9fbff;
+  filter: drop-shadow(0 3px 0 #16181d) drop-shadow(0 0 8px #ffffff6e);
+  text-shadow: 1px 1px 0 #fff9,-2px 3px 0 #272a30;
+}
+
+.material-text.material-neon {
+  color: transparent !important;
+  background: linear-gradient(180deg,#fff 0%,#565b64 18%,#f7f9ff 34%,#1b1e23 52%,#c9cdd5 70%,#3f444c 86%,#fff 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-stroke: 1px #e9edf4 !important;
+  filter: drop-shadow(0 3px 0 #090a0d) drop-shadow(0 0 7px #ffffff45) !important;
+  text-shadow: 1px 1px 0 #fff8,-2px 3px 0 #17191e !important;
+}
+
+.identity-title-preview {
+  position: relative;
+}
+
+.identity-title-preview::after {
+  content: "✦";
+  position: absolute;
+  right: 12%;
+  top: 22%;
+  color: #fff;
+  font-size: 17px;
+  text-shadow: 0 0 10px var(--title-colour,#e9a5c4);
+}
+
+.title-font-options .material-chrome {font-size:22px!important}
+.title-font-options .material-holo {font-size:21px!important}
+.title-font-options .material-neon {font-size:21px!important}
+
+.identity-title-preview strong {
+  font-size: clamp(31px,4vw,52px);
+}

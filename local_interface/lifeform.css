@@ -1,0 +1,29 @@
+.lifeform-lab{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,.65fr);gap:24px;margin:20px 0 30px;padding:20px;border:1px solid color-mix(in srgb,var(--pink) 48%,var(--line));background:linear-gradient(145deg,#120b12,#080608 72%);box-shadow:0 26px 80px #0009}
+.lifeform-stage{position:relative;aspect-ratio:1;overflow:hidden;border:1px solid #70324f;background:#040306;box-shadow:inset 0 0 100px #000,0 18px 55px #0009}
+.lifeform-stage canvas{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none}
+.lifeform-stage canvas:focus-visible{outline:2px solid #ff79b6;outline-offset:3px}
+.lifeform-stage-copy{position:absolute;z-index:2;left:24px;top:22px;max-width:min(440px,72%);pointer-events:none;text-shadow:0 2px 20px #000}
+.lifeform-stage-copy h3{font:500 clamp(1.25rem,2.8vw,2.35rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:10px 0;color:#fff0f7}
+.lifeform-stage-copy p{max-width:38rem;margin:0;color:#d6bfca;font-size:.83rem;line-height:1.55}
+.lifeform-status{position:absolute;z-index:2;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;gap:12px;font:700 .65rem/1.2 Consolas,monospace;letter-spacing:.12em;color:#ffd0e4;pointer-events:none}
+.lifeform-status span{padding:7px 9px;border:1px solid #ffffff38;background:#060407b8;backdrop-filter:blur(8px)}
+.lifeform-instruction{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 0;color:var(--muted);font-size:.72rem;letter-spacing:.02em}
+.lifeform-instruction strong{color:#ff9ac5;font:700 .67rem/1.4 Consolas,monospace;letter-spacing:.12em}
+.lifeform-dna{border-left:1px solid var(--line);padding:6px 0 4px 22px}
+.lifeform-dna h3{font:500 1.25rem/1.2 Georgia,serif;margin:10px 0 16px}
+.lifeform-roles{display:grid;gap:8px;margin-bottom:18px}
+.lifeform-role{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);gap:11px;align-items:center;padding:10px;border:1px solid #3e2735;background:#0b080c;overflow:hidden}
+.lifeform-role::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--role-colour,#ff348e);box-shadow:0 0 18px var(--role-colour,#ff348e)}
+.lifeform-role i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid color-mix(in srgb,var(--role-colour) 58%,white);background:radial-gradient(circle,var(--role-colour),#080609 72%);box-shadow:0 0 20px color-mix(in srgb,var(--role-colour) 36%,transparent);font:700 .63rem/1 Consolas,monospace;color:#fff}
+.lifeform-role strong,.lifeform-role small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lifeform-role strong{font-size:.77rem;color:#fff0f7}.lifeform-role small{margin-top:4px;font-size:.66rem;color:var(--muted)}
+.legacy-photo-studio{margin:0 0 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0}
+.legacy-photo-studio>summary{cursor:pointer;color:#efb5cf;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.legacy-photo-studio[open]>summary{margin-bottom:16px}
+#composition-photo.lifeform-only>.photo-studio,
+#composition-photo.lifeform-only>.composition-footer{display:none!important}
+.lifeform-actions{display:grid;gap:.65rem;margin-top:1rem}
+.lifeform-actions .apply-button,.lifeform-actions .outline-button{width:100%}
+#composition-result-albums{display:none!important}
+@media(max-width:980px){.lifeform-lab{grid-template-columns:1fr}.lifeform-dna{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.lifeform-roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.lifeform-lab{padding:10px}.lifeform-stage-copy{left:15px;top:14px;max-width:82%}.lifeform-stage-copy p{display:none}.lifeform-status{left:12px;right:12px;bottom:10px}.lifeform-roles{grid-template-columns:1fr}.lifeform-instruction{display:none}}

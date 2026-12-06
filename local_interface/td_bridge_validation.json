@@ -1,0 +1,61 @@
+{
+  "url": "http://127.0.0.1:8765/",
+  "health": {
+    "application": "beyond-the-cover-local",
+    "records": 640,
+    "td_bridge": 1
+  },
+  "status": {
+    "ok": true,
+    "request_id": "40ca5fbcb94749e0985614a391bda802",
+    "project": "BEYOND_THE_COVER_interaction_v09.toe",
+    "cover": "itzy",
+    "demo_running": false
+  },
+  "frontend": {
+    "app.js": {
+      "matches_disk": true,
+      "bytes": 9689
+    },
+    "index.html": {
+      "matches_disk": true,
+      "bytes": 5231
+    }
+  },
+  "selections": [
+    {
+      "key": [
+        "B_2018-2026",
+        "1608248892"
+      ],
+      "title": "IT'z Different - Single",
+      "acknowledgement": {
+        "ok": true,
+        "request_id": "18227be806e542e8933f7941c3f0b007",
+        "project": "BEYOND_THE_COVER_interaction_v09.toe",
+        "cover": "itzy",
+        "demo_running": false
+      }
+    },
+    {
+      "key": [
+        "A_2010-2017",
+        "999644771"
+      ],
+      "title": "17 CARAT",
+      "acknowledgement": {
+        "ok": true,
+        "request_id": "3d0e082e19dd43149f2dd7ee80cf8925",
+        "project": "BEYOND_THE_COVER_interaction_v09.toe",
+        "cover": "seventeen",
+        "demo_running": false
+      }
+    }
+  ],
+  "manual_tests_remaining": [
+    "Browser visibility, layout, actual mouse clicks and refresh",
+    "Fresh reopen v09 with MCP disconnected",
+    "Physical parallax, DEPTH, EXPLODE, Canny, RESET, REASSEMBLE, PLAY DEMO and STOP after archive selection"
+  ],
+  "verification_type": "File comparison and HTTP/API acknowledgements; not browser click testing"
+}

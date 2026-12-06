@@ -1,0 +1,37 @@
+{
+  "schema": "btc-album-dna-v1",
+  "checked_on": "2026-11-04",
+  "scope": "Only the five releases selected when v13 was implemented. Other selections fall back to their own archive genre, without artist-level genre transfer.",
+  "artists": {
+    "SEVENTEEN": {"type": "boy_group", "sources": ["https://magazine.weverse.io/article/view/1744?lang=en"]},
+    "ILLIT": {"type": "girl_group", "sources": ["https://beliftlab.com/artist/profile/ILLIT"]},
+    "RIIZE": {"type": "boy_group", "sources": ["https://cdn2.smentertainment.com/wp-content/uploads/2024/02/4Q23_ScriptENG_CEO-Message_20240206.pdf"]},
+    "TWS": {"type": "boy_group", "sources": ["https://magazine.weverse.io/article/view/991?lang=en"]}
+  },
+  "releases": {
+    "A_2010-2017/1107471199": {
+      "artist": "SEVENTEEN", "title": "FIRST 'LOVE&LETTER'", "details": [],
+      "note": "The matching Apple Music release confirms K-Pop. No narrower release-wide genre is asserted; artist/subunit genres are not transferred to this album."
+    },
+    "B_2018-2026/1741605277": {
+      "artist": "ILLIT", "title": "Magnetic (Remixes) - Single",
+      "details": [{"phrase": "Magnetic: an R&B remix", "scope": "The track Magnetic (R & B Remix) on the selected remix release only", "basis": "BELIFT LAB's label-provided audio explicitly identifies the R & B Remix and the Magnetic (Remixes) release. This does not classify every remix or every ILLIT song as R&B.", "sources": ["https://www.youtube.com/watch?v=7naXJ6n4eKQ", "https://music.apple.com/us/album/magnetic-remixes-single/1741605277"]}],
+      "note": "Fine detail applies to the named remix, not the original single or the entire selection."
+    },
+    "B_2018-2026/1749589149": {
+      "artist": "RIIZE", "title": "RIIZING - The 1st Mini Album",
+      "details": [{"phrase": "RIIZING: disco/funk and dance tracks", "scope": "Specific tracks on RIIZING: Boom Boom Bass, Talk Saxy and Impossible", "basis": "Apple Music's release-specific editorial describes a disco-led title track, funk on Talk Saxy and dance on Impossible; it also describes a ballad elsewhere. The album is not assigned one exclusive subgenre.", "sources": ["https://music.apple.com/us/album/riizing-the-1st-mini-album/1749589149"]}],
+      "note": "Mixed track-level directions within this album; no RIIZE-wide genre is inferred."
+    },
+    "B_2018-2026/1787328074": {
+      "artist": "RIIZE", "title": "Hug - Single", "details": [],
+      "note": "Apple Music and SM's own release video verify the selected single. Only the release's broad K-Pop category is used; RIIZING's disco/funk description is not transferred to Hug.",
+      "additional_sources": ["https://www.youtube.com/watch?v=4zve1lFvVQA"]
+    },
+    "B_2018-2026/1826976186": {
+      "artist": "TWS", "title": "Kiss Kiss Shy Shy (Korean Ver.) - Single", "details": [],
+      "note": "The matching distributor release is categorized K-Pop. No fine genre is asserted. The archive/distributor date is July 29 while the official Korean announcement indicates July 22; this date discrepancy is not used for music style or generation.",
+      "additional_sources": ["https://weverse.io/tws/notice/28751?hl=ko", "https://www.youtube.com/watch?v=4RTcBgcVtOE"]
+    }
+  }
+}
